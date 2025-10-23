@@ -1,16 +1,57 @@
-# React + Vite
+# Tshegofatso Kgole | Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a personal **React + Vite** portfolio project that showcases my **software development projects**, a **tech updates feed**, and a **personal blog**.  
+It’s designed to highlight my skills, journey, and interests in tech while offering a clean and modern interface.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+- 🧑‍💻 **Portfolio Section** — Display personal and professional projects with live demos and GitHub links.  
+- 📰 **Tech Updates Feed** — Fetch and display the latest technology news using a public API (like [NewsAPI](https://newsapi.org/) or [Mediastack](https://mediastack.com/)).  
+- ✍️ **Personal Blog** — Write and share blog posts about tech, learning, and experiences.  
+- 📱 **Responsive Design** — Works seamlessly across devices.  
+- ⚡ **Vite + React** — Fast development with Hot Module Replacement (HMR).  
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+| Category | Technologies |
+|-----------|---------------|
+| **Frontend** | React, Vite, JavaScript, Tailwind CSS |
+| **State Management** | React Hooks / Context API |
+| **Routing** | React Router |
+| **APIs** | News API / Custom JSON Server for blog posts |
+| **Deployment** | Vercel / Netlify |
+
+---
+
+## 📂 Folder Structure
+portfolio/
+├── public/
+├── src/
+│ ├── components/ # Reusable UI components
+│ ├── pages/ # Portfolio, Blog, TechFeed pages
+│ ├── assets/ # Images, icons
+│ ├── App.jsx # Main app component
+│ ├── main.jsx # Entry point
+│ └── styles/ # Tailwind or custom styles
+├── package.json
+├── vite.config.js
+└── README.md
+
+---
+
+## 👩🏽‍💻 Author
+Tshegofatso Kgole
+📍 Cape Town, South Africa
+💌 tshegokgole6@gmail.com
+🔗 https://www.linkedin.com/in/tshegofatso-kgole/
+💻 GitHub 
+
+--
+
+
+## 📝 License
+This project is open source and available under the MIT License.
